@@ -1,0 +1,112 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem 2rem;
+    background: rgba(22, 22, 22, 0.85);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    &__left {
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+    }
+
+    &__logo {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-size: 1.15rem;
+        font-weight: 700;
+        color: #fff;
+        text-decoration: none;
+        letter-spacing: -0.02em;
+        transition: opacity 0.2s;
+
+        svg {
+            color: #ff2d78;
+        }
+
+        &:hover {
+            opacity: 0.85;
+        }
+    }
+
+    &__links {
+        display: flex;
+        gap: 0.25rem;
+    }
+
+    &__link {
+        color: rgba(255, 255, 255, 0.55);
+        text-decoration: none;
+        font-size: 0.875rem;
+        font-weight: 500;
+        padding: 0.4rem 0.85rem;
+        border-radius: 6px;
+        transition: all 0.2s;
+
+        &:hover {
+            color: #fff;
+            background: rgba(255, 255, 255, 0.06);
+        }
+    }
+
+    &__right {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    &__user {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        color: rgba(255, 255, 255, 0.7);
+        font-size: 0.875rem;
+        font-weight: 500;
+        padding: 0.35rem 0.75rem;
+        background: rgba(255, 255, 255, 0.04);
+        border-radius: 8px;
+        border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    &__logout {
+        display: flex;
+        align-items: center;
+        gap: 0.4rem;
+        background: rgba(210, 13, 59, 0.12);
+        color: #f87171;
+        border: 1px solid rgba(210, 13, 59, 0.2);
+        padding: 0.4rem 0.85rem;
+        border-radius: 8px;
+        font-size: 0.8rem;
+        font-weight: 500;
+        cursor: pointer;
+        transition: all 0.2s;
+
+        &:hover {
+            background: rgba(210, 13, 59, 0.25);
+            border-color: rgba(210, 13, 59, 0.4);
+            color: #fca5a5;
+        }
+    }
+}
+
+@media (max-width: 640px) {
+    .navbar {
+        padding: 0.75rem 1rem;
+
+        &__links {
+            display: none;
+        }
+
+        &__user {
+            display: none;
+        }
+    }
+}
